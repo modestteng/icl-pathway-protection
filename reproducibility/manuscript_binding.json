@@ -1,9 +1,9 @@
 {
   "schema": "icl_code_only_manuscript_binding_v1",
-  "source_sha256": "548a6c837bd9dae95e5937e00b00b6acf2d753f7172c9a3dc475350dcc737db5",
+  "source_sha256": "c1bf087e7d0aa06fa9092a2db6859646000f82d0ca24bf1986c1c13fbb391bee",
   "figures": 7,
   "tables": 20,
   "algorithms": 1,
   "scope": "English manuscript and supplement source identities. Counts cover both files.",
-  "supplement_sha256": "99fc5726b1984e6c66a1675563ce1a6f27884aedd79d8a28a3664478fef7a623"
+  "supplement_sha256": "955536c6098ca3a104d1420c43d0e0850595c3bdac2c6b12686e754b457839ae"
 }

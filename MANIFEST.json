@@ -1,6 +1,6 @@
 {
   "schema": "icl_paper_code_only_release_v1",
-  "manuscript_sha256": "548a6c837bd9dae95e5937e00b00b6acf2d753f7172c9a3dc475350dcc737db5",
+  "manuscript_sha256": "c1bf087e7d0aa06fa9092a2db6859646000f82d0ca24bf1986c1c13fbb391bee",
   "manifest_self_excluded": true,
   "scope": "Paper code, necessary configuration and cited pathway/statistical metadata; no raw scientific data or full experimental outputs.",
   "files": [
@@ -1732,12 +1732,12 @@
     {
       "path": "reproducibility/holm_family_record.json",
       "bytes": 5072,
-      "sha256": "5d771e524bfc8b09bccb439ea0e9f51e11b1a5f7e271f25586828fcd3759b6da"
+      "sha256": "03de7abf54edf1ce5e937c77c1d9d2b0cfd61284f538bef21056541aa4f9b874"
     },
     {
       "path": "reproducibility/manuscript_binding.json",
       "bytes": 375,
-      "sha256": "34778c02ddcb7f95606385a50727deaaf2f6dcc139a57b08b1354002506aefd5"
+      "sha256": "964e702f309f28f8efabdd02c059020f4fe802ea36947d80e9b1a8ef1040ff3a"
     },
     {
       "path": "reproducibility/manuscript_seed_registry.json",
@@ -1747,7 +1747,7 @@
     {
       "path": "reproducibility/paper_inventory.json",
       "bytes": 7830,
-      "sha256": "b530dcc4c7a322a009b1d92672d9ef93075a76766d97ce50a000fc9bdc808c9a"
+      "sha256": "f8e6d5da44ffc1daa1f6095154b2f8dac3275b3e1910ce8daa0765955f630846"
     },
     {
       "path": "reproducibility/path_selection_policy.json",
@@ -1762,7 +1762,7 @@
     {
       "path": "reproducibility/selected_pathways.json",
       "bytes": 10698,
-      "sha256": "72bcdd0efb111933273c6e870f6f7a9e37c35a08e69ebc201fb82eb8033eef57"
+      "sha256": "b4b26de1ea9dc65d3e662d9bc2a9ee55ceb5258a9057de37cef98887c10aedb7"
     },
     {
       "path": "reproducibility/source_provenance.json",
