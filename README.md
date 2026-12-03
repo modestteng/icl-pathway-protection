@@ -9,6 +9,7 @@ The **current tracked tree is limited to 5,000,000 bytes (5 MB)**, including its
 - `experiments/exp_014_*`, `exp_016_*`, `exp_017_*`, `exp_023_*`: causal interventions and module localization.
 - `experiments/exp_030_*` through `exp_038_*`: primary protection, task-loss/random/replay/L2 controls, independent replication and protection-strength experiments.
 - `experiments/exp_040_scale_generalization_v2/`: architecture-independent mechanisms, path sets, Adam update projection, and two-layer experiment code.
+- [Two-layer MLP experiment](experiments/exp_056_2l_mlp_retention/): Pre-LN model with five paired seeds, matched controls, pathway selection and update projection. The run commands are in the [reproduction guide](reproducibility/MINIMAL_REPRODUCTION.md#two-layer-mlp-experiment).
 - `experiments/exp_054_*`, `exp_055_*`: current four-layer adapters. They reuse exp040 kernels and exp047 utilities. Protocol keys, code IDs and generated output directories use the manuscript IDs directly. Only the eight reported four-layer trajectories are configured.
 - `experiments/exp_041_*` through `exp_046_*`: frozen external-image evaluation, long-term continuation, training-cost and MEAN25 code.
 
@@ -24,10 +25,10 @@ The [paper-data release](https://github.com/modestteng/icl-pathway-protection/re
 
 ## Metadata cited by the manuscript
 
-- [Selected pathway IDs](reproducibility/selected_pathways.json) (Appendix A.4 and Table A.1): all 18 trajectories, with experiment group, architecture, initialization/training seeds, complete selected IDs and their indexing convention.
-- [Historical Holm family](reproducibility/holm_family_record.json) (Appendix C.2): all nine comparison definitions and the six retained raw/adjusted p-value pairs. The three historical 4L/128 comparisons H1--H3 have no retained sample-size or p-value records and are explicitly marked `unavailable_in_retained_archive` with `null` values. They are missing records, not nonsignificant results. The complete original nine-test Holm correction cannot be independently recalculated from this file. The current eight-pair four-layer test is separate.
+- [Selected pathway IDs](reproducibility/selected_pathways.json) (Supplementary Section A.4 and Table A.2): all 23 trajectories, with experiment group, architecture, initialization/training seeds, complete selected IDs and their indexing convention.
+- [Historical Holm family](reproducibility/holm_family_record.json) (Supplementary Section C.2): all nine comparison definitions and the six retained raw/adjusted p-value pairs. The three historical 4L/128 comparisons H1--H3 have no retained sample-size or p-value records and are explicitly marked `unavailable_in_retained_archive` with `null` values. They are missing records, not nonsignificant results. The complete original nine-test Holm correction cannot be independently recalculated from this file. The current eight-pair four-layer test is separate.
 
-These two files are part of the default branch and its exact release allowlist. Paths in their `sources` and `source_file` fields identify the retained research archive; they do not promise that the underlying files are present in the compact Git checkout. Run `python3 tools/verify_selected_pathways.py` to check the 18 pathway/seed identities without scientific imports or model execution.
+These two files are part of the default branch and its exact release allowlist. Paths in their `sources` and `source_file` fields identify the retained research archive; they do not promise that the underlying files are present in the compact Git checkout. Run `python3 tools/verify_selected_pathways.py` to check the 23 pathway/seed identities without scientific imports or model execution.
 
 ## Check this source release
 
@@ -39,4 +40,4 @@ This standard-library check enforces the exact file allowlist, 5 MB budget, per-
 
 [UPSTREAM_SETUP.md](UPSTREAM_SETUP.md) describes restoring the pinned external model code. CUDA compatibility pins remain in `experiments/reproduction_support/requirements_jax_cuda.txt`. These are the recorded scientific environment, not a newly tested environment.
 
-The Git tree is the compact source release; the linked data release contains all currently retained manuscript research artifacts identified by its manifest. The three historical four-layer Holm-test records are no longer retained and are marked as unavailable in the statistical record. Pinned upstream source and original benchmark datasets remain linked separately. Publishing these files does not constitute a new training or inference rerun.
+The November 10 data release contains the earlier experiments listed in its manifest. The two-layer MLP implementation and configuration are available on this branch. The three historical four-layer Holm-test records are no longer retained and are marked as unavailable in the statistical record. Pinned upstream source and original benchmark datasets remain linked separately. Publishing these files does not constitute a new training or inference rerun.

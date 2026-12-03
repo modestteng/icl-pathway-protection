@@ -109,6 +109,7 @@ def check_seed_identities(load, registry):
         'primary': 'exp_033_random_path_only_protection',
         'independent_replication': 'exp_036_multiseed_path_protection',
         'two_layer_scale': 'exp_040_scale_generalization_v2',
+        'two_layer_mlp': 'exp_056_2l_mlp_retention',
         'fixed_start_and_transfer': 'exp_042_seed_and_horizon',
     }
     assert set(groups) == set(owners) | {'four_layer_depth'}, 'Unexpected seed groups'
@@ -123,6 +124,10 @@ def check_seed_identities(load, registry):
             config = load('experiments/' + owners[key] + '/settings.json')
             architectures = ([architecture(config['architectures'][name]) for name in ('base', 'width')]
                              if key == 'two_layer_scale' else [baseline])
+            if key == 'two_layer_mlp':
+                mlp = config['architectures']['mlp64']
+                assert mlp['mlp_ratio'] == 4.0 and mlp['num_heads'] == 8
+                architectures = [architecture(mlp) + '+MLP']
             configured.update(rows(key, architectures, config['training_seeds']))
         else:
             depth_ids = set()
@@ -136,7 +141,7 @@ def check_seed_identities(load, registry):
                                        list(protocol['seeds'].values())))
             assert len(depth_ids) == 8, 'Four-layer group must contain eight manuscript IDs'
     assert expected == configured, 'Seed identity mismatch (group, architecture, ID, init, train): ' + str(sorted(expected ^ configured))
-    assert count == 20 and len(expected) == 25, 'Unexpected manuscript seed counts'
+    assert count == 25 and len(expected) == 30, 'Unexpected manuscript seed counts'
     return count, len(expected)
 
 
@@ -178,6 +183,9 @@ def check_seeds(files):
         frozen = load(parent + 'frozen_runtime_config_sha256.json')
         for name, expected in frozen.items():
             assert digest(files['experiments/exp_040_scale_generalization_v2/' + name]) == expected
+    mlp = 'experiments/exp_056_2l_mlp_retention/'
+    for name, expected in load(mlp + 'code_manifest.json').items():
+        assert digest(files[mlp + name]) == expected, mlp + name
     provenance = load('reproducibility/source_provenance.json')
     source_rows = provenance['python_sources']
     for row in source_rows:
@@ -317,6 +325,11 @@ def main():
         binding = json.loads(files['reproducibility/manuscript_binding.json'])
         inventory = json.loads(files['reproducibility/paper_inventory.json'])
         assert inventory['manuscript_sha256'] == binding['source_sha256']
+        assert inventory['supplement_sha256'] == binding['supplement_sha256']
+        for path in PAPER_METADATA_PATHS:
+            record = json.loads(files[path])
+            assert record['manuscript_sha256'] == binding['source_sha256'], path
+            assert record['supplement_sha256'] == binding['supplement_sha256'], path
     except (AssertionError, KeyError, StopIteration, ValueError) as exc:
         errors.append('Source/configuration check failed: ' + str(exc))
     if args.update_manifest and not errors:

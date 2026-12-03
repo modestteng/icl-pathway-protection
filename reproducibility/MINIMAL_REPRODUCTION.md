@@ -16,8 +16,8 @@ The audit checks the released file hashes, syntax, seed definitions and syntheti
 selection-rule cases. It imports no scientific modules and runs no model.
 The Git tree contains source/configuration and the two explicitly public metadata
 records cited by the manuscript: [selected pathways](selected_pathways.json)
-(Appendix A.4 and Table A.1) and the [historical Holm family](holm_family_record.json)
-(Appendix C.2). Other experiment-process notes and verification reports remain
+(Supplementary Section A.4 and Table A.2) and the [historical Holm family](holm_family_record.json)
+(Supplementary Section C.2). Other experiment-process notes and verification reports remain
 outside this Git source release. Retained paper data are linked separately below.
 
 Validate the released pathway file, or pass a different local file explicitly:
@@ -71,6 +71,36 @@ four-layer comparison is a separate analysis. Missing values were not reconstruc
    `experiments/exp_002_main_reproduction/final_00020000000/original_config.json`,
    the two features under `data/`, and the seven restored upstream files under
    `source/`. Use a fresh output directory for new runs.
+
+## Two-layer MLP experiment
+
+Restore the pinned upstream files as described above. The November 10
+paper-data release supplies the shared configuration and Omniglot features in
+`work/paper_assets/assets/`. Copy the restored upstream Python files to its
+`source/` directory. Check the feature, configuration and model-source hashes
+against `experiments/exp_056_2l_mlp_retention/input_spec.json`. Set
+`ICL056_ASSETS` to that assets directory and `ICL056_OUTPUTS` to a fresh
+output directory for this experiment.
+
+From the repository root, preview all five seed pairs and their job dependencies:
+
+```bash
+python3 experiments/exp_056_2l_mlp_retention/scheduler.py --plan
+```
+
+With the pinned Linux CUDA environment and inputs in place, run the cohort,
+then summarize and check its outputs:
+
+```bash
+python3 experiments/exp_056_2l_mlp_retention/scheduler.py --workers-per-gpu 1
+python3 experiments/exp_056_2l_mlp_retention/analyze.py
+python3 experiments/exp_056_2l_mlp_retention/verify_results.py
+```
+
+The scheduler creates sequence pools, checks the MLP implementation and runs
+the ordinary and protected arms. For a single training seed, pass `--seed s13`
+to the scheduler. The aggregate analysis expects the full cohort.
+The November 10 archive predates the MLP experiment.
 
 ## Generate the five sequence pools
 

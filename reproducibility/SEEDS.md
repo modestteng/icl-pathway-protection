@@ -2,7 +2,7 @@
 
 Each trajectory has one experiment-local ID, shared by the manuscript and code. Protocol keys, seed IDs, output directory names and saved-result metadata use that same ID. Initialization and training numbers are reproducibility parameters.
 
-The machine-readable source is [manuscript_seed_registry.json](manuscript_seed_registry.json). Read a label together with its experimental group and architecture: `s18`--`s22` identify different numerical seed pairs in the two-layer fixed-start and four-layer experiments. Both two-layer architectures share the five pairs in `two_layer_scale`, yielding 25 architecture trajectories from 20 seed-pair records.
+The machine-readable source is [manuscript_seed_registry.json](manuscript_seed_registry.json). Read a label together with its experimental group and architecture: `s18`--`s22` identify different numerical seed pairs in the two-layer fixed-start and four-layer experiments. All three two-layer architectures share five initialization/training pairs. The six experiment groups contain 25 group-specific seed records and 30 architecture trajectories.
 
 ## Experiment IDs and random values
 
@@ -15,6 +15,11 @@ The machine-readable source is [manuscript_seed_registry.json](manuscript_seed_r
 | two_layer_scale | 2L/64, 2L/128 | s15 | 15 | 12 |
 | two_layer_scale | 2L/64, 2L/128 | s16 | 16 | 13 |
 | two_layer_scale | 2L/64, 2L/128 | s17 | 17 | 14 |
+| two_layer_mlp | 2L/64+MLP | s13 | 13 | 10 |
+| two_layer_mlp | 2L/64+MLP | s14 | 14 | 11 |
+| two_layer_mlp | 2L/64+MLP | s15 | 15 | 12 |
+| two_layer_mlp | 2L/64+MLP | s16 | 16 | 13 |
+| two_layer_mlp | 2L/64+MLP | s17 | 17 | 14 |
 | fixed_start_and_transfer | 2L/64 | s18 | 18 | 15 |
 | fixed_start_and_transfer | 2L/64 | s19 | 19 | 16 |
 | fixed_start_and_transfer | 2L/64 | s20 | 20 | 17 |
@@ -31,7 +36,7 @@ The machine-readable source is [manuscript_seed_registry.json](manuscript_seed_r
 
 ## Group uses and configurations
 
-The primary and independent groups use exp033 and exp036 settings. The two-layer architecture group uses exp040 settings; fixed-start and transfer groups use exp042 settings. The exp054 protocol contains only s18, s19, s23, s24 and s25. The exp055 protocol contains only s20, s21 and s22. Both use the manuscript IDs directly, and together contain exactly the eight four-layer trajectories. No experimental outputs are distributed.
+The primary and independent groups use exp033 and exp036 settings. The attention-only and MLP two-layer groups use exp040 and exp056 settings, respectively; fixed-start and transfer groups use exp042 settings. The exp054 protocol contains only s18, s19, s23, s24 and s25. The exp055 protocol contains only s20, s21 and s22. Both use the manuscript IDs directly, and together contain exactly the eight four-layer trajectories. No experimental outputs are distributed.
 
 ## ID scope and experiment roles
 

@@ -1,8 +1,9 @@
 {
   "schema": "icl_code_only_manuscript_binding_v1",
-  "source_sha256": "b90a5de1055401bb22539ac014208939de150794a5be775f65ddfa03e3114639",
-  "figures": 8,
-  "tables": 19,
+  "source_sha256": "548a6c837bd9dae95e5937e00b00b6acf2d753f7172c9a3dc475350dcc737db5",
+  "figures": 7,
+  "tables": 20,
   "algorithms": 1,
-  "scope": "English manuscript identity for this Git source tree and the retained research artifacts linked from README.md."
+  "scope": "English manuscript and supplement source identities. Counts cover both files.",
+  "supplement_sha256": "99fc5726b1984e6c66a1675563ce1a6f27884aedd79d8a28a3664478fef7a623"
 }

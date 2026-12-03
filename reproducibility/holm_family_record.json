@@ -134,6 +134,9 @@
       "p_holm": null
     }
   ],
-  "manuscript_sha256": "b90a5de1055401bb22539ac014208939de150794a5be775f65ddfa03e3114639",
-  "provenance_scope": "Source and source_file paths identify the author-retained archive. Those raw outputs are not included in this public source release; the records in this file are self-contained."
+  "manuscript_sha256": "548a6c837bd9dae95e5937e00b00b6acf2d753f7172c9a3dc475350dcc737db5",
+  "provenance_scope": "Source and source_file paths identify the author-retained archive. Those raw outputs are not included in this public source release; the records in this file are self-contained.",
+  "historical_manuscript_sha256": "8ccd3bc3fba10b8c0df0c0e394f025fea9b830ac8853cc5519d2f9a5485c7ceb",
+  "version_note": "The historical fingerprint identifies the earlier English source that cited these retained tests. The manuscript and supplement fingerprints below identify the current submission sources. The tests and missing values are unchanged.",
+  "supplement_sha256": "99fc5726b1984e6c66a1675563ce1a6f27884aedd79d8a28a3664478fef7a623"
 }

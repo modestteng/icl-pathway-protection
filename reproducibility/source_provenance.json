@@ -699,12 +699,72 @@
       "sha256": "38fd1185b07bdc94ee77ab67a73128792002245fb93d0322e053ff1140be3a58"
     },
     {
+      "path": "experiments/exp_056_2l_mlp_retention/analyze.py",
+      "sha256": "12c53b5175d85a436fdc5498d360121969f5f0af0b7a76f8078d06391b09db71"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/common.py",
+      "sha256": "632889ad90d82c1e5a5dd0d4f0119ee8f1bf5bee2f773a4bf5ee7fba1c377b70"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/datasets.py",
+      "sha256": "8042e9688261ef483aa14ade2daf4d55adb62c5a6b8ee4e38b21035879867391"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/engine.py",
+      "sha256": "a2abad83ea4764e8592421d72298f52f48effdfe3186e60b09450cffe22f8b58"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/mechanism.py",
+      "sha256": "5a3e61210efaef06dbfb3fd08ddce561b5f868924dd5b2916362a90d63454498"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/mechanism_checks.py",
+      "sha256": "d5be460aa8cea59e57585b856b1bbf2aeb92ea014ac0c36b0cb1ec0c46876185"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/original_mechanism64.py",
+      "sha256": "777fd04b0645c246b3cda4959dd92f022816ebeb1ae1d12fd00ca7f024055530"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/path_set.py",
+      "sha256": "ed7e77ad5d8b272a81ad55ec982c7d1fc3e2de8c21059cfb684ae3644a3d40a1"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/projection.py",
+      "sha256": "845ae3ad8d922e546d41589c55eaf3129b509184e04d6a91dd4d10a892c20b38"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/scheduler.py",
+      "sha256": "214912730365994e22574121a1f32777461eb637ecb69e194655308115ec3959"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/science.py",
+      "sha256": "bc9c1c3e31e7452b4818a2ca9763bf5bfa87b2ee89dfb42beb082c9f590ef8e1"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/set_checks.py",
+      "sha256": "1079cc67bd8e00eec6f0b25c85dcaf997d6092e6976af9cec49eca09abfdc5c5"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/timing.py",
+      "sha256": "794d43c2b5e10dcc81513409c2ac059c490cebd72b5876236037da850503adc9"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/verify_results.py",
+      "sha256": "c3027f93fa7d16d35546acdeb39844b8774491deb3c50d2b165231f3f8143a13"
+    },
+    {
+      "path": "experiments/exp_056_2l_mlp_retention/worker.py",
+      "sha256": "ef1c8b87f0946a97eefaa314cc29c9451caeb187b82164d8d2675c09cb69796c"
+    },
+    {
       "path": "tools/prepare_upstream.py",
       "sha256": "53aa89a6f21ca68c595fc4843ed04cb8b98ab27010a81b0f0afbda6a2a470da5"
     },
     {
       "path": "tools/verify_selected_pathways.py",
-      "sha256": "0f42a0dfea9bd3c37ab67fac48106f7b999b5a631b1b4e48b4281d52be7fe753"
+      "sha256": "66f6fb0dea132622dc78ff47603aa660f9bf5e42142cd7132ee4d2b1579bb7c0"
     }
   ]
 }

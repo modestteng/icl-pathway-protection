@@ -1,0 +1,44 @@
+{
+  "schema": "exp056-assets-v1",
+  "source_files": [
+    "main.py",
+    "main_utils.py",
+    "models.py",
+    "samplers.py",
+    "opto.py"
+  ],
+  "files": {
+    "config.json": {
+      "sha256": "087d75600c800335ce31c49cf951e05608ca186204811a519bc37cf3ee622a1b"
+    },
+    "data/omniglot_features_norotate.h5": {
+      "sha256": "c285fa17ef735cbed0b35a8599e6044cebb98a9f2fc51846277d7c865da69172"
+    },
+    "data/omniglot_features_reordered.h5": {
+      "sha256": "52ac0d9abdb119d9ed548e1896318e53d6776137599a42d09d005ee421bce166"
+    },
+    "source/main.py": {
+      "sha256": "85814cae9c85cadd498d7cb1376708c9f9f2bcac237127943ff4697268754815"
+    },
+    "source/main_utils.py": {
+      "sha256": "07bfe1c34366643bc89d8b9a4194c195846e462be31ddf432734b0a817b8727d"
+    },
+    "source/models.py": {
+      "sha256": "2509f2a436dd16336f496769bb3d43df89e579cefd178b394d409b46c8892f99"
+    },
+    "source/samplers.py": {
+      "sha256": "d285d7d6796996162c0e445bd4d93cdd54c8e9d400bb69e81d054e1bc7a841da"
+    },
+    "source/opto.py": {
+      "sha256": "46cbdcc2ef3c7a8688dfb365dcdc7fac753c05e96e8fee47373e2b1a2ad5d1b3"
+    }
+  },
+  "pinned_versions": {
+    "jax": "0.4.26",
+    "jaxlib_distribution": "0.4.26+cuda12.cudnn89",
+    "equinox": "0.11.4",
+    "optax": "0.2.2",
+    "numpy": "1.26.4",
+    "h5py": "3.11.0"
+  }
+}

@@ -68,6 +68,40 @@
       ]
     },
     {
+      "id": "two_layer_mlp",
+      "architectures": [
+        "2L/64+MLP"
+      ],
+      "use": "Two-layer Transformer with a position-wise feedforward MLP",
+      "seeds": [
+        {
+          "id": "s13",
+          "init": 13,
+          "train": 10
+        },
+        {
+          "id": "s14",
+          "init": 14,
+          "train": 11
+        },
+        {
+          "id": "s15",
+          "init": 15,
+          "train": 12
+        },
+        {
+          "id": "s16",
+          "init": 16,
+          "train": 13
+        },
+        {
+          "id": "s17",
+          "init": 17,
+          "train": 14
+        }
+      ]
+    },
+    {
       "id": "fixed_start_and_transfer",
       "architectures": [
         "2L/64"

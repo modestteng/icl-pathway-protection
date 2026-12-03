@@ -18,7 +18,7 @@ def main():
     expected = {
         (group['id'], model, seed['id'], seed['init'], seed['train'])
         for group in registry['groups']
-        if group['id'] in ('two_layer_scale', 'four_layer_depth')
+        if group['id'] in ('two_layer_scale', 'two_layer_mlp', 'four_layer_depth')
         for model in group['architectures'] for seed in group['seeds']
     }
     actual = set()
@@ -44,7 +44,7 @@ def main():
                                          train=row['train_seed'])
             assert sorted(saved['selected']) == paths
             assert saved['candidate_count'] == n
-    assert actual == expected and len(actual) == 18
+    assert actual == expected and len(actual) == 23
     depth_path = args.depth_results
     if depth_path is not None:
         depth = json.loads(depth_path.read_text())['seeds']

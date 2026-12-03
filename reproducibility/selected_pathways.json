@@ -1,5 +1,5 @@
 {
-  "description": "Selected pathway IDs for all trajectories in manuscript Table A.1.",
+  "description": "Selected pathway IDs for all trajectories in Supplementary Table A.2.",
   "indexing": {
     "formula": "path_id = 8 * (source_layer - 1) + source_head",
     "source_layer_first_index": 1,
@@ -12,6 +12,7 @@
   },
   "sources": {
     "two_layer": "experiments/exp_040_scale_generalization_v2/final_results/cloud4090_20261021/review_tables/mechanism_summary.csv",
+    "two_layer_mlp": "experiments/exp_056_2l_mlp_retention/final_results/autodl4090_20261202/review_tables/mechanism_summary.csv",
     "four_layer": "reproducibility/paper_depth_results.json",
     "seed_mapping": "reproducibility/manuscript_seed_registry.json"
   },
@@ -148,6 +149,71 @@
       "source_file": "experiments/exp_040_scale_generalization_v2/final_results/cloud4090_20261021/review_tables/mechanism_summary.csv"
     },
     {
+      "model": "2L/64+MLP",
+      "seed_id": "s13",
+      "selected_pathway_count": 1,
+      "selected_path_ids": [
+        0
+      ],
+      "experiment_group": "two_layer_mlp",
+      "init_seed": 13,
+      "train_seed": 10,
+      "candidate_count": 8,
+      "source_file": "experiments/exp_056_2l_mlp_retention/final_results/autodl4090_20261202/review_tables/mechanism_summary.csv"
+    },
+    {
+      "model": "2L/64+MLP",
+      "seed_id": "s14",
+      "selected_pathway_count": 1,
+      "selected_path_ids": [
+        3
+      ],
+      "experiment_group": "two_layer_mlp",
+      "init_seed": 14,
+      "train_seed": 11,
+      "candidate_count": 8,
+      "source_file": "experiments/exp_056_2l_mlp_retention/final_results/autodl4090_20261202/review_tables/mechanism_summary.csv"
+    },
+    {
+      "model": "2L/64+MLP",
+      "seed_id": "s15",
+      "selected_pathway_count": 1,
+      "selected_path_ids": [
+        6
+      ],
+      "experiment_group": "two_layer_mlp",
+      "init_seed": 15,
+      "train_seed": 12,
+      "candidate_count": 8,
+      "source_file": "experiments/exp_056_2l_mlp_retention/final_results/autodl4090_20261202/review_tables/mechanism_summary.csv"
+    },
+    {
+      "model": "2L/64+MLP",
+      "seed_id": "s16",
+      "selected_pathway_count": 1,
+      "selected_path_ids": [
+        3
+      ],
+      "experiment_group": "two_layer_mlp",
+      "init_seed": 16,
+      "train_seed": 13,
+      "candidate_count": 8,
+      "source_file": "experiments/exp_056_2l_mlp_retention/final_results/autodl4090_20261202/review_tables/mechanism_summary.csv"
+    },
+    {
+      "model": "2L/64+MLP",
+      "seed_id": "s17",
+      "selected_pathway_count": 1,
+      "selected_path_ids": [
+        7
+      ],
+      "experiment_group": "two_layer_mlp",
+      "init_seed": 17,
+      "train_seed": 14,
+      "candidate_count": 8,
+      "source_file": "experiments/exp_056_2l_mlp_retention/final_results/autodl4090_20261202/review_tables/mechanism_summary.csv"
+    },
+    {
       "model": "4L/128",
       "seed_id": "s18",
       "selected_pathway_count": 1,
@@ -277,7 +343,8 @@
     }
   ],
   "schema": "icl_selected_pathways_v2",
-  "scope": "All 18 trajectories in manuscript Table A.1; IDs are local to experiment group and architecture.",
-  "manuscript_sha256": "b90a5de1055401bb22539ac014208939de150794a5be775f65ddfa03e3114639",
-  "provenance_scope": "Source and source_file paths identify the author-retained archive. Those raw outputs are not included in this public source release; the records in this file are self-contained."
+  "scope": "All 23 trajectories in Supplementary Table A.2; IDs are local to experiment group and architecture.",
+  "manuscript_sha256": "548a6c837bd9dae95e5937e00b00b6acf2d753f7172c9a3dc475350dcc737db5",
+  "provenance_scope": "Source and source_file paths identify the author-retained archive. Those raw outputs are not included in this public source release; the records in this file are self-contained.",
+  "supplement_sha256": "99fc5726b1984e6c66a1675563ce1a6f27884aedd79d8a28a3664478fef7a623"
 }

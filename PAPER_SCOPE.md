@@ -27,6 +27,7 @@ This source-only selection is bound by SHA-256 to the current English manuscript
 | exp_047_cross_layer_label_k | Frozen driver/kernel utilities imported by exp054/055; no older diagnostic run data or execution protocol. |
 | exp_054_uncapped_five_seeds | Four-layer trajectories s18, s19, s23, s24 and s25; code and manuscript IDs are identical. |
 | exp_055_uncapped_four_seeds | Four-layer trajectories s20, s21 and s22; only these three manuscript trajectories are configured. |
+| exp_056_2l_mlp_retention | Two-layer Pre-LN MLP, width 64, five s13–s17 seed pairs and six matched arms. |
 
 Select the manuscript ID directly when invoking an adapter with `--seed`. The two four-layer protocols contain exactly the eight reported trajectories.
 

@@ -1,6 +1,6 @@
 {
   "schema": "icl_paper_code_scope_v1",
-  "manuscript_sha256": "b90a5de1055401bb22539ac014208939de150794a5be775f65ddfa03e3114639",
+  "manuscript_sha256": "548a6c837bd9dae95e5937e00b00b6acf2d753f7172c9a3dc475350dcc737db5",
   "experimental_families": {
     "exp_002_main_reproduction": {
       "id": "baseline",
@@ -206,7 +206,17 @@
         "tab:depth-fixed-seeds"
       ],
       "description": "Three retained four-layer trajectories used by current paper labels s20,s21,s22; actual seed pairs are in manuscript_seed_registry.json."
+    },
+    "exp_056_2l_mlp_retention": {
+      "id": "two_layer_mlp",
+      "locators": [
+        "sec:scale-results",
+        "tab:scale-summary",
+        "tab:scale-localization"
+      ],
+      "description": "Two-layer Pre-LN MLP experiment with five matched initialization/training seeds."
     }
   },
-  "scope": "Git source/configuration only. The retained manuscript research code, numerical outputs, shared inputs and four-layer checkpoints are published separately in the paper-data release linked from README.md."
+  "scope": "Git source/configuration only. The retained manuscript research code, numerical outputs, shared inputs and four-layer checkpoints are published separately in the paper-data release linked from README.md.",
+  "supplement_sha256": "99fc5726b1984e6c66a1675563ce1a6f27884aedd79d8a28a3664478fef7a623"
 }
